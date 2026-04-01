@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IIT Madras BS Programs: Career Guide for 12th Pass Students</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg2: #f8f7f4;
+    --bg3: #f0ede8;
+    --text: #1a1918;
+    --text2: #5a5855;
+    --text3: #9a9590;
+    --border: rgba(0,0,0,0.09);
+    --blue: #1a5fa8;
+    --blue-bg: #eaf2fc;
+    --teal: #0d6b52;
+    --teal-bg: #e2f4ee;
+    --amber: #8a5200;
+    --amber-bg: #fff3e0;
+    --purple: #5e3ab7;
+    --purple-bg: #f0ecfb;
+    --red: #a02828;
+    --red-bg: #fdf0f0;
+    --green: #2d6a10;
+    --green-bg: #edf7e4;
+    --gray-bg: #f1efea;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1917; --bg2: #232220; --bg3: #2c2b28;
+      --text: #ede9e2; --text2: #aba7a0; --text3: #706d68;
+      --border: rgba(255,255,255,0.09);
+      --blue: #78b4f0; --blue-bg: #0c2d50;
+      --teal: #4dc9a0; --teal-bg: #082f22;
+      --amber: #f0a840; --amber-bg: #3a2400;
+      --purple: #a888f8; --purple-bg: #270e5e;
+      --red: #f08080; --red-bg: #3a0f0f;
+      --green: #88cc50; --green-bg: #132808;
+      --gray-bg: #2c2b28;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 15px; }
+
+  /* HERO */
+  .hero { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 44px 48px 36px; }
+  .hero-eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--text3); margin-bottom: 10px; }
+  .hero h1 { font-size: 30px; font-weight: 700; line-height: 1.25; margin-bottom: 10px; }
+  .hero .subtitle { font-size: 15px; color: var(--text2); max-width: 680px; }
+  .hero-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 500; padding: 4px 12px; border-radius: 20px; }
+  .tag-blue { background: var(--blue-bg); color: var(--blue); }
+  .tag-teal { background: var(--teal-bg); color: var(--teal); }
+  .tag-amber { background: var(--amber-bg); color: var(--amber); }
+  .tag-purple { background: var(--purple-bg); color: var(--purple); }
+  .tag-green { background: var(--green-bg); color: var(--green); }
+  .tag-red { background: var(--red-bg); color: var(--red); }
+
+  /* NAV */
+  .toc-bar { background: var(--bg3); border-bottom: 1px solid var(--border); padding: 14px 48px; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+  .toc-bar a { font-size: 13px; color: var(--text2); text-decoration: none; }
+  .toc-bar a:hover { color: var(--blue); }
+
+  /* LAYOUT */
+  .page { padding: 0 48px 80px; }
+  .section { margin-top: 60px; scroll-margin-top: 24px; }
+  .section-label { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--text3); margin-bottom: 6px; }
+  h2 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
+  .section-desc { font-size: 14px; color: var(--text2); margin-bottom: 24px; max-width: 720px; }
+  h3 { font-size: 17px; font-weight: 600; margin: 28px 0 10px; }
+  h4 { font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+  p { color: var(--text2); margin-bottom: 10px; font-size: 14px; }
+  p strong { color: var(--text); font-weight: 600; }
+
+  /* PROGRAM CARDS */
+  .program-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .pcard { border: 1.5px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+  .pcard-header { padding: 18px 20px 14px; border-bottom: 1px solid var(--border); }
+  .pcard-header .program-num { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
+  .pcard-header h4 { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+  .pcard-header .tagline { font-size: 13px; color: var(--text2); }
+  .pcard-body { padding: 16px 20px; }
+  .pcard-body li { font-size: 13px; color: var(--text2); margin-bottom: 7px; padding-left: 16px; position: relative; }
+  .pcard-body li::before { content: "→"; position: absolute; left: 0; color: var(--text3); font-size: 11px; top: 2px; }
+  .pcard-body li strong { color: var(--text); font-weight: 600; }
+  .pcard-ds .pcard-header { background: var(--blue-bg); }
+  .pcard-es .pcard-header { background: var(--teal-bg); }
+  .pcard-ae .pcard-header { background: var(--amber-bg); }
+  .pcard-mg .pcard-header { background: var(--purple-bg); }
+  .pcard-ds .program-num { color: var(--blue); }
+  .pcard-es .program-num { color: var(--teal); }
+  .pcard-ae .program-num { color: var(--amber); }
+  .pcard-mg .program-num { color: var(--purple); }
+
+  /* CALLOUTS */
+  .callout { border-radius: 10px; padding: 16px 20px; margin: 16px 0; font-size: 13.5px; color: var(--text2); }
+  .callout strong { font-weight: 600; }
+  .callout-warn { background: var(--amber-bg); border-left: 3px solid var(--amber); border-radius: 0 10px 10px 0; }
+  .callout-warn strong { color: var(--amber); }
+  .callout-danger { background: var(--red-bg); border-left: 3px solid var(--red); border-radius: 0 10px 10px 0; }
+  .callout-danger strong { color: var(--red); }
+  .callout-success { background: var(--green-bg); border-left: 3px solid var(--green); border-radius: 0 10px 10px 0; }
+  .callout-success strong { color: var(--green); }
+  .callout-info { background: var(--blue-bg); border-left: 3px solid var(--blue); border-radius: 0 10px 10px 0; }
+  .callout-info strong { color: var(--blue); }
+
+  /* DIFFICULTY BARS */
+  .diff-table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  .diff-table td { padding: 9px 12px; font-size: 13px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  .diff-table tr:last-child td { border-bottom: none; }
+  .diff-table .label { color: var(--text2); width: 180px; }
+  .bar-wrap { display: flex; align-items: center; gap: 8px; }
+  .bar-bg { flex: 1; height: 7px; background: var(--bg3); border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 4px; }
+  .fill-ds { background: var(--blue); }
+  .fill-es { background: var(--teal); }
+  .fill-ae { background: var(--amber); }
+  .fill-mg { background: var(--purple); }
+  .bar-num { font-size: 12px; color: var(--text3); min-width: 32px; }
+
+  /* RANK TABLE */
+  .rank-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  .rank-table th { background: var(--bg3); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--text3); padding: 10px 14px; text-align: left; }
+  .rank-table td { padding: 12px 14px; border-bottom: 1px solid var(--border); font-size: 13px; color: var(--text2); vertical-align: top; }
+  .rank-table tr:last-child td { border-bottom: none; }
+  .rank-table td:first-child { font-weight: 700; font-size: 22px; color: var(--text3); width: 44px; }
+  .rank-table td strong { color: var(--text); font-weight: 600; }
+  .rank-table tr:hover td { background: var(--bg2); }
+
+  /* PROS/CONS GRID */
+  .pc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0; }
+  .pc-card { border-radius: 10px; padding: 16px 18px; }
+  .pc-pros { background: var(--green-bg); }
+  .pc-cons { background: var(--red-bg); }
+  .pc-card h5 { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 12px; }
+  .pc-pros h5 { color: var(--green); }
+  .pc-cons h5 { color: var(--red); }
+  .pc-card li { font-size: 13px; color: var(--text2); margin-bottom: 8px; padding-left: 18px; position: relative; list-style: none; line-height: 1.5; }
+  .pc-pros li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 700; }
+  .pc-cons li::before { content: "✗"; position: absolute; left: 0; color: var(--red); font-weight: 700; }
+  .pc-card li strong { color: var(--text); font-weight: 600; }
+
+  /* VERDICT CARDS */
+  .verdict-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; margin: 20px 0; }
+  .vc { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+  .vc .vc-label { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--text3); margin-bottom: 8px; }
+  .vc .vc-winner { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+  .vc .vc-reason { font-size: 13px; color: var(--text2); line-height: 1.55; }
+  .win-blue { color: var(--blue); }
+  .win-teal { color: var(--teal); }
+  .win-amber { color: var(--amber); }
+  .win-purple { color: var(--purple); }
+
+  /* FINAL RECOMMENDATION BOX */
+  .rec-box { background: var(--blue-bg); border: 2px solid var(--blue); border-radius: var(--radius); padding: 28px 32px; margin: 30px 0; }
+  .rec-box .rec-headline { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; color: var(--blue); margin-bottom: 10px; }
+  .rec-box h3 { font-size: 20px; font-weight: 700; margin-bottom: 10px; color: var(--text); }
+  .rec-box p { font-size: 14px; color: var(--text2); margin-bottom: 8px; }
+  .rec-box p strong { color: var(--text); }
+  .rec-box .rec-reason { font-size: 14.5px; color: var(--text2); line-height: 1.75; }
+
+  .avoid-box { background: var(--red-bg); border: 2px solid var(--red); border-radius: var(--radius); padding: 22px 28px; margin: 20px 0; }
+  .avoid-box .avoid-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; color: var(--red); margin-bottom: 8px; }
+  .avoid-box h4 { font-size: 16px; font-weight: 700; margin-bottom: 8px; color: var(--text); }
+  .avoid-box p { font-size: 14px; color: var(--text2); margin-bottom: 0; }
+
+  .backup-box { background: var(--purple-bg); border: 2px solid var(--purple); border-radius: var(--radius); padding: 22px 28px; margin: 20px 0; }
+  .backup-box .backup-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; color: var(--purple); margin-bottom: 8px; }
+  .backup-box h4 { font-size: 16px; font-weight: 700; margin-bottom: 8px; color: var(--text); }
+  .backup-box p { font-size: 14px; color: var(--text2); margin-bottom: 0; }
+
+  /* FACT GRID */
+  .fact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin: 16px 0; }
+  .fact-box { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 16px; text-align: center; }
+  .fact-box .fnum { font-size: 24px; font-weight: 700; }
+  .fact-box .fdesc { font-size: 12px; color: var(--text3); margin-top: 4px; line-height: 1.4; }
+
+  /* FIT MATRIX */
+  .fit-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 13px; }
+  .fit-table th { background: var(--bg3); padding: 10px 12px; text-align: left; font-size: 12px; font-weight: 600; color: var(--text3); text-transform: uppercase; letter-spacing: .04em; border-bottom: 1px solid var(--border); }
+  .fit-table td { padding: 11px 12px; border-bottom: 1px solid var(--border); color: var(--text2); vertical-align: top; }
+  .fit-table tr:last-child td { border-bottom: none; }
+  .fit-table td:first-child { font-weight: 600; color: var(--text); }
+  .fit-table tr:hover td { background: var(--bg2); }
+  .good { color: var(--green); font-weight: 600; }
+  .bad { color: var(--red); font-weight: 600; }
+  .ok { color: var(--amber); font-weight: 600; }
+
+  /* CHECKLIST */
+  .checklist { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; margin: 16px 0; }
+  .checklist h4 { margin-bottom: 14px; font-size: 14px; }
+  .check-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; font-size: 13.5px; color: var(--text2); }
+  .check-item input { margin-top: 4px; width: 16px; height: 16px; flex-shrink: 0; cursor: pointer; accent-color: var(--blue); }
+  .check-item label { cursor: pointer; line-height: 1.5; }
+
+  .sep { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+
+  .disclaimer { background: var(--gray-bg); border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; font-size: 12px; color: var(--text3); margin-top: 50px; }
+
+  @media (max-width: 720px) {
+    .hero, .toc-bar, .page { padding-left: 20px; padding-right: 20px; }
+    .program-grid, .pc-grid { grid-template-columns: 1fr; }
+    .rank-table td:first-child { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eyebrow">IIT Madras BS Programs · Career Counseling Guide · 2026</div>
+  <h1>Which IIT Madras BS Degree Is Right for You?</h1>
+  <p class="subtitle">A brutally honest, no-jargon guide for a 12th-pass , who is unsure about her/his interests and wants a stable, well-paying career — without risking too much pressure or failure.</p>
+  <div class="hero-tags">
+    <span class="tag tag-blue">BS Data Science</span>
+    <span class="tag tag-teal">BS Electronic Systems</span>
+    <span class="tag tag-amber">BS Aeronautical &amp; Space</span>
+    <span class="tag tag-purple">BS Management &amp; Data Science</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<div class="toc-bar">
+  <a href="#overview">1. Overview</a>
+  <a href="#difficulty">2. Difficulty</a>
+  <a href="#careers">3. Careers &amp; Salary</a>
+  <a href="#flexibility">4. Flexibility</a>
+  <a href="#fit">5. Natural Fit</a>
+  <a href="#proscons">6. Pros &amp; Cons</a>
+  <a href="#reality">7. Reality Check</a>
+  <a href="#verdict">8. Final Verdict</a>
+  <a href="#recommendation">9. My Recommendation</a>
+</div>
+
+<div class="page">
+
+<!-- SECTION 1: OVERVIEW -->
+<div class="section" id="overview">
+  <div class="section-label">Section 01</div>
+  <h2>What Are These Programs? (Simple Explanation)</h2>
+  <p class="section-desc">Before choosing anything, you need to understand what you're actually signing up for. Here are the 4 programs explained as simply as possible.</p>
+
+  <div class="program-grid">
+    <!-- DATA SCIENCE -->
+    <div class="pcard pcard-ds">
+      <div class="pcard-header">
+        <div class="program-num">Program 1 · Most Popular</div>
+        <h4>BS in Data Science &amp; Applications</h4>
+        <div class="tagline">Working with numbers, patterns, AI and code to solve business problems</div>
+      </div>
+      <div class="pcard-body">
+        <ul>
+          <li><strong>What you study:</strong> Math, statistics, Python coding, machine learning, AI, data analysis, software building</li>
+          <li><strong>Think of it as:</strong> Learning to teach computers to find patterns in large amounts of data — like how Netflix decides what to show you next</li>
+          <li><strong>Eligibility:</strong> Open to ALL streams — Science, Commerce, even Arts. Only need Class 10 Math.</li>
+          <li><strong>Entry:</strong> 4-week online qualifier + exam (no JEE needed)</li>
+          <li><strong>Fees:</strong> ₹3–3.5 lakhs total for full BS (cheapest option)</li>
+          <li><strong>Duration:</strong> 3–4 years at your own pace</li>
+          <li><strong>Campus visits:</strong> Not required — everything online + local exam centres</li>
+          <li><strong>Students enrolled:</strong> 36,000+ (most popular IITM online BS)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ELECTRONIC SYSTEMS -->
+    <div class="pcard pcard-es">
+      <div class="pcard-header">
+        <div class="program-num">Program 2 · Hardware Focus</div>
+        <h4>BS in Electronic Systems</h4>
+        <div class="tagline">Building circuits, chips, microcontrollers and embedded hardware</div>
+      </div>
+      <div class="pcard-body">
+        <ul>
+          <li><strong>What you study:</strong> Electronics circuits, microprocessors, embedded C coding, IoT, sensors, PCB design, signals</li>
+          <li><strong>Think of it as:</strong> Learning to design the "brain" inside your phone, your car, or a satellite — the actual physical chip and hardware</li>
+          <li><strong>Eligibility:</strong> Class 12 with Physics AND Maths (Science stream required)</li>
+          <li><strong>Entry:</strong> 4-week qualifier + exam (no JEE needed)</li>
+          <li><strong>Fees:</strong> ₹9.4 lakhs + ₹60K–1.2L travel costs over 4 years</li>
+          <li><strong>Duration:</strong> 3–4 years at your own pace</li>
+          <li><strong>Campus visits:</strong> MANDATORY every semester (1–2 weeks in Chennai)</li>
+          <li><strong>Students enrolled:</strong> 1,000–2,000 (small, niche program)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- AERONAUTICAL -->
+    <div class="pcard pcard-ae">
+      <div class="pcard-header">
+        <div class="program-num">Program 3 · Brand New (2026)</div>
+        <h4>BS in Aeronautical &amp; Space Technology</h4>
+        <div class="tagline">Aircraft design, drones, rockets, space systems and aerospace engineering</div>
+      </div>
+      <div class="pcard-body">
+        <ul>
+          <li><strong>What you study:</strong> Aerodynamics, flight mechanics, structural analysis, materials, propulsion, UAVs (drones), space systems</li>
+          <li><strong>Think of it as:</strong> Learning to design airplanes, drones, and spacecraft — the engineering behind aviation and space missions</li>
+          <li><strong>Eligibility:</strong> Class 12 with Physics AND Maths (Science stream required)</li>
+          <li><strong>Entry:</strong> 4-week qualifier + exam; or JEE clearance</li>
+          <li><strong>Fees:</strong> Similar structure to ES (pay per course) — total estimated ₹8–10 lakhs</li>
+          <li><strong>Duration:</strong> 3–4 years at your own pace</li>
+          <li><strong>Campus visits:</strong> Required at Diploma + Degree level (at least some lab sessions)</li>
+          <li><strong>VERY IMPORTANT:</strong> This program launched in FEBRUARY 2026 — no placement data, no alumni, no reviews yet</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- MANAGEMENT -->
+    <div class="pcard pcard-mg">
+      <div class="pcard-header">
+        <div class="program-num">Program 4 · Business + Data</div>
+        <h4>BS in Management &amp; Data Science</h4>
+        <div class="tagline">Business management + data analytics for future managers and analysts</div>
+      </div>
+      <div class="pcard-body">
+        <ul>
+          <li><strong>What you study:</strong> Finance, economics, supply chain, marketing, HR, business strategy + data analytics, statistics, decision-making with data</li>
+          <li><strong>Think of it as:</strong> Learning to run businesses smarter using data — like a mini-MBA with tech skills included</li>
+          <li><strong>Eligibility:</strong> Class 12 with English and Maths — open to Science AND Commerce students</li>
+          <li><strong>Entry:</strong> 4-week qualifier + exam (no JEE needed)</li>
+          <li><strong>Fees:</strong> Pay per course — estimated similar to DS program (₹3–4 lakhs total)</li>
+          <li><strong>Duration:</strong> 3–4 years at your own pace</li>
+          <li><strong>Campus visits:</strong> Not required (online program)</li>
+          <li><strong>IMPORTANT:</strong> Launched in 2026 — very new program, limited track record</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout callout-warn">
+    <strong>Quick reality check:</strong> Two of these four programs (Aeronautical Space and Management) launched in 2026. They have ZERO placement history. Zero alumni to ask. This matters enormously when making a career decision. You're betting on potential, not proven outcomes.
+  </div>
+</div>
+
+<hr class="sep">
+
+<!-- SECTION 2: DIFFICULTY -->
+<div class="section" id="difficulty">
+  <div class="section-label">Section 02</div>
+  <h2>Difficulty Level (Very Important for You)</h2>
+  <p class="section-desc">You mentioned you're slightly worried about difficulty and pressure. Here is the most honest assessment of each program's hardness — from someone who has no interest in sugarcoating it.</p>
+
+  <h3>Overall Difficulty Ranking (Easiest to Hardest)</h3>
+  <table class="rank-table">
+    <thead><tr><th>#</th><th>Program</th><th>Why</th><th>Danger Zone</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td><strong><span style="color:var(--purple)">Management &amp; Data Science</span></strong><br><span style="font-size:12px;color:var(--text3)">Easiest overall</span></td>
+        <td>Business subjects (finance, marketing, HR) are more conceptual and less formula-heavy. Data analytics component is moderate. No heavy Physics or core engineering. More reading and thinking, less grinding formulas.</td>
+        <td>Statistics and economics can be tough. Business strategy requires clear thinking.</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td><strong><span style="color:var(--blue)">Data Science &amp; Applications</span></strong><br><span style="font-size:12px;color:var(--text3)">Moderate — math-heavy</span></td>
+        <td>Foundation level has REAL IIT-level Math and Statistics that many students underestimate. Coding gets serious at Diploma level. NOT easy — but structured well. You build up gradually if you're disciplined.</td>
+        <td>Statistics and Linear Algebra in Foundation level cause the most dropouts. If you dislike formulas, this will hurt.</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td><strong><span style="color:var(--teal)">Electronic Systems</span></strong><br><span style="font-size:12px;color:var(--text3)">Hard — Physics + Code + Labs</span></td>
+        <td>Requires PCM background. Circuit analysis is genuinely difficult. You also need to do home lab experiments + travel to campus. Triple load: theory + coding (embedded C) + physical hardware lab. No shortcuts.</td>
+        <td>If you struggle with Physics or can't understand circuit diagrams, this will be a nightmare.</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td><strong><span style="color:var(--amber)">Aeronautical &amp; Space</span></strong><br><span style="font-size:12px;color:var(--text3)">Hardest overall</span></td>
+        <td>Aerospace Engineering is one of the toughest engineering fields. Fluid dynamics, aerodynamics, structural mechanics, propulsion — all require strong Physics and Math. IIT Madras's regular BTech Aerospace is one of the most competitive branches.</td>
+        <td>This is HARD even for students who love the subject. Without clear passion, it's a recipe for dropping out.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Subject-by-Subject Difficulty</h3>
+  <table class="diff-table">
+    <tbody>
+      <tr>
+        <td class="label">Math intensity</td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--blue)">Data Science</span><div class="bar-bg"><div class="bar-fill fill-ds" style="width:82%"></div></div><span class="bar-num">High</span></div></td>
+      </tr>
+      <tr>
+        <td class="label"></td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--purple)">Mgmt &amp; DS</span><div class="bar-bg"><div class="bar-fill fill-mg" style="width:55%"></div></div><span class="bar-num">Medium</span></div></td>
+      </tr>
+      <tr>
+        <td class="label"></td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--teal)">Electronics</span><div class="bar-bg"><div class="bar-fill fill-es" style="width:75%"></div></div><span class="bar-num">High</span></div></td>
+      </tr>
+      <tr>
+        <td class="label"></td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--amber)">Aeronautical</span><div class="bar-bg"><div class="bar-fill fill-ae" style="width:95%"></div></div><span class="bar-num">Very High</span></div></td>
+      </tr>
+      <tr><td colspan="2" style="height:8px;border:none"></td></tr>
+      <tr>
+        <td class="label">Coding required?</td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--blue)">Data Science</span><div class="bar-bg"><div class="bar-fill fill-ds" style="width:90%"></div></div><span class="bar-num">A lot</span></div></td>
+      </tr>
+      <tr>
+        <td class="label"></td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--purple)">Mgmt &amp; DS</span><div class="bar-bg"><div class="bar-fill fill-mg" style="width:45%"></div></div><span class="bar-num">Some</span></div></td>
+      </tr>
+      <tr>
+        <td class="label"></td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--teal)">Electronics</span><div class="bar-bg"><div class="bar-fill fill-es" style="width:70%"></div></div><span class="bar-num">Moderate</span></div></td>
+      </tr>
+      <tr>
+        <td class="label"></td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--amber)">Aeronautical</span><div class="bar-bg"><div class="bar-fill fill-ae" style="width:40%"></div></div><span class="bar-num">Some</span></div></td>
+      </tr>
+      <tr><td colspan="2" style="height:8px;border:none"></td></tr>
+      <tr>
+        <td class="label">Dropout risk</td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--blue)">Data Science</span><div class="bar-bg"><div class="bar-fill fill-ds" style="width:70%"></div></div><span class="bar-num">High</span></div></td>
+      </tr>
+      <tr>
+        <td class="label"></td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--purple)">Mgmt &amp; DS</span><div class="bar-bg"><div class="bar-fill fill-mg" style="width:40%"></div></div><span class="bar-num">Medium</span></div></td>
+      </tr>
+      <tr>
+        <td class="label"></td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--teal)">Electronics</span><div class="bar-bg"><div class="bar-fill fill-es" style="width:60%"></div></div><span class="bar-num">Medium</span></div></td>
+      </tr>
+      <tr>
+        <td class="label"></td>
+        <td><div class="bar-wrap"><span style="width:100px;font-size:12px;color:var(--amber)">Aeronautical</span><div class="bar-bg"><div class="bar-fill fill-ae" style="width:85%"></div></div><span class="bar-num">Very High</span></div></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout callout-info">
+    <strong>Important for you specifically:</strong> You said you don't want an "extremely tough" path. The honest answer is that ALL four IIT Madras programs require real effort — these are not easy certificates. However, Management &amp; Data Science has the most forgiving difficulty curve. Data Science is next, but its Foundation math weeds out the unprepared quickly.
+  </div>
+</div>
+
+<hr class="sep">
+
+<!-- SECTION 3: CAREERS -->
+<div class="section" id="careers">
+  <div class="section-label">Section 03</div>
+  <h2>Careers &amp; Salary (Realistic Numbers)</h2>
+  <p class="section-desc">Here are the actual job roles and salary ranges — not the inflated claims from brochures, but what real graduates are getting.</p>
+
+  <div class="program-grid">
+    <div class="pcard pcard-ds">
+      <div class="pcard-header">
+        <div class="program-num">Data Science</div>
+        <h4>Jobs &amp; Salaries</h4>
+      </div>
+      <div class="pcard-body">
+        <ul>
+          <li><strong>Job roles:</strong> Data Analyst, ML Engineer, Software Developer, Business Analyst, Data Scientist, Product Analyst</li>
+          <li><strong>Industries:</strong> IT, fintech, e-commerce, healthcare, banking, startups — essentially everywhere</li>
+          <li><strong>Fresh grad salary (realistic):</strong> ₹5–10 LPA for most; ₹3.6–15 LPA is the documented range</li>
+          <li><strong>Median through IIC placement cell:</strong> ₹6 LPA; average ₹7.5 LPA</li>
+          <li><strong>Highest on record (IIC):</strong> ₹20 LPA — for exceptional candidates</li>
+          <li><strong>5–8 years experienced:</strong> ₹15–40 LPA if you build strong skills</li>
+          <li><strong>Higher studies:</strong> Strong GATE outcomes; admitted to top US universities (Georgia Tech, etc.)</li>
+          <li><strong>Job market:</strong> Very large, diverse — but entry-level is competitive due to many candidates</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pcard pcard-mg">
+      <div class="pcard-header">
+        <div class="program-num">Management &amp; Data Science</div>
+        <h4>Jobs &amp; Salaries</h4>
+      </div>
+      <div class="pcard-body">
+        <ul>
+          <li><strong>Job roles:</strong> Business Analyst, Management Trainee, Operations Manager, Marketing Analyst, Supply Chain Analyst, HR Analyst, Financial Analyst</li>
+          <li><strong>Industries:</strong> Consulting, FMCG, banking, startups, corporate sector — very broad</li>
+          <li><strong>Fresh grad salary (estimated):</strong> ₹5–10 LPA for analyst roles; ₹3–6 LPA for MT/trainee roles</li>
+          <li><strong>Important caveat:</strong> No actual placement data yet — program is brand new in 2026</li>
+          <li><strong>Ceiling with MBA later:</strong> ₹20–50 LPA if you combine this with a good MBA from IIM/XLRI</li>
+          <li><strong>Alternative path:</strong> Many students may pursue CAT/GMAT after this for MBA</li>
+          <li><strong>Job market:</strong> Broad and diverse — management roles exist in every sector</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pcard pcard-es">
+      <div class="pcard-header">
+        <div class="program-num">Electronic Systems</div>
+        <h4>Jobs &amp; Salaries</h4>
+      </div>
+      <div class="pcard-body">
+        <ul>
+          <li><strong>Job roles:</strong> Embedded Systems Engineer, VLSI Engineer, Hardware Engineer, IoT Developer, Firmware Engineer, Chip Design Analyst</li>
+          <li><strong>Industries:</strong> Semiconductor, automotive, defence, consumer electronics, telecom, space</li>
+          <li><strong>Fresh grad salary:</strong> ₹6–12 LPA in core semiconductor roles (above average for freshers)</li>
+          <li><strong>Caveat:</strong> Need additional VLSI/embedded specialization for top product companies</li>
+          <li><strong>With M.Tech in VLSI:</strong> ₹15–35 LPA at Qualcomm, Intel, NVIDIA, etc.</li>
+          <li><strong>5-year outlook:</strong> Very strong — India semiconductor mission targeting ₹1,00,000+ crore sector</li>
+          <li><strong>Note:</strong> No placement data from this specific IITM BS program yet (first batch 2027+)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pcard pcard-ae">
+      <div class="pcard-header">
+        <div class="program-num">Aeronautical &amp; Space</div>
+        <h4>Jobs &amp; Salaries</h4>
+      </div>
+      <div class="pcard-body">
+        <ul>
+          <li><strong>Job roles:</strong> Aerospace Engineer (ISRO, HAL, BDL), UAV/Drone Engineer, Structural Analyst, CFD Engineer, Aviation safety, Defence R&amp;D</li>
+          <li><strong>Potential employers mentioned by IIT Madras:</strong> HAL, BDL, MISHRA DHATU, GE Aerospace, Boeing, Airbus, Rolls-Royce, Ansys, Siemens</li>
+          <li><strong>Fresh grad salary (general aerospace):</strong> ₹5–10 LPA at PSUs (ISRO, HAL) through competitive exams; ₹8–20 LPA at private aerospace companies</li>
+          <li><strong>Reality check:</strong> PSU aerospace jobs require separate competitive exams (GATE + interviews). The degree alone does NOT guarantee ISRO/HAL jobs.</li>
+          <li><strong>Number of jobs available:</strong> Significantly fewer than IT/DS — aerospace hiring volume is much smaller</li>
+          <li><strong>Important:</strong> Zero placement data — program launched Feb 2026</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout callout-danger">
+    <strong>Salary reality check:</strong> Many websites and social media posts claim IITM BS students earn ₹50–80 LPA. This is either misleading or refers to experienced professionals who also have this degree. Fresh graduates with only this BS degree realistically start at ₹4–10 LPA depending on the program and their skills. Building to ₹20+ LPA takes 3–5 years of dedicated work.
+  </div>
+</div>
+
+<hr class="sep">
+
+<!-- SECTION 4: FLEXIBILITY -->
+<div class="section" id="flexibility">
+  <div class="section-label">Section 04</div>
+  <h2>Flexibility for Someone with No Clear Interest</h2>
+  <p class="section-desc">You haven't found your passion yet — and that's completely normal. Here's which program gives you the most room to explore and least risk if interest never fully develops.</p>
+
+  <table class="fit-table">
+    <thead>
+      <tr>
+        <th>Program</th>
+        <th>If interest doesn't develop</th>
+        <th>Exit options</th>
+        <th>Can pivot to other fields?</th>
+        <th>Safety rating</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Data Science</td>
+        <td>You still learn coding + statistics. These skills are useful everywhere — even without being a data scientist</td>
+        <td>Exit with Foundation cert, Diploma (programming or DS), BSc, or full BS. Can later go to MBA, product roles, or SWE</td>
+        <td class="good">Yes — skills transfer to finance, consulting, marketing, SWE</td>
+        <td class="good">Safe</td>
+      </tr>
+      <tr>
+        <td>Management &amp; DS</td>
+        <td>You still get business understanding + some analytics. Can pivot to MBA, HR, operations, sales roles easily</td>
+        <td>Diploma in Data Analytics for Business is a strong exit credential. BS gives broader options</td>
+        <td class="good">Yes — most business roles welcome this background</td>
+        <td class="good">Very Safe</td>
+      </tr>
+      <tr>
+        <td>Electronic Systems</td>
+        <td>If you dislike circuits and hardware, you're in trouble. Very specialized — hard to pivot to non-electronics roles</td>
+        <td>Foundation cert if you exit early. But core skills (embedded C, circuits) don't transfer easily to other fields</td>
+        <td class="bad">Mostly No — trapped in electronics domain unless you do additional study</td>
+        <td class="bad">Risky</td>
+      </tr>
+      <tr>
+        <td>Aeronautical &amp; Space</td>
+        <td>Extremely risky. Aerospace is one of the most narrow career paths. If you don't love it, you'll struggle through tough courses with limited payoff</td>
+        <td>Diploma in Aeronautics. But aerospace-specific skills are very hard to use elsewhere</td>
+        <td class="bad">No — very domain-specific</td>
+        <td class="bad">Most Risky</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout callout-success">
+    <strong>Best for confused beginners:</strong> Management &amp; Data Science or Data Science. Both give you broadly transferable skills. Even if you "don't love" the subject, what you learn (communication, data analysis, statistics, business thinking) is useful across dozens of different job types.
+  </div>
+</div>
+
+<hr class="sep">
+
+<!-- SECTION 5: NATURAL FIT -->
+<div class="section" id="fit">
+  <div class="section-label">Section 05</div>
+  <h2>Which Program Fits Your Natural Personality?</h2>
+  <p class="section-desc">Answer these questions honestly. They'll help you discover your natural fit even without a defined passion.</p>
+
+  <div class="checklist">
+    <h4>Answer these honestly (no right or wrong answers):</h4>
+    <div class="check-item"><input type="checkbox" id="q1"><label for="q1">In school, did you enjoy Math problems — not just memorizing formulas, but actually solving tricky problems?</label></div>
+    <div class="check-item"><input type="checkbox" id="q2"><label for="q2">Do you find it interesting when companies figure out what customers want (like how Amazon recommends products)?</label></div>
+    <div class="check-item"><input type="checkbox" id="q3"><label for="q3">Do you like working on computers, coding, or figuring out how apps/websites work?</label></div>
+    <div class="check-item"><input type="checkbox" id="q4"><label for="q4">Are you comfortable sitting alone for long hours focused on a screen?</label></div>
+    <div class="check-item"><input type="checkbox" id="q5"><label for="q5">Do you find business topics interesting — how companies make money, marketing, strategy?</label></div>
+    <div class="check-item"><input type="checkbox" id="q6"><label for="q6">Do you like working with people and communicating more than just solving equations?</label></div>
+    <div class="check-item"><input type="checkbox" id="q7"><label for="q7">Have you ever taken apart electronics or been curious about how circuits inside gadgets work?</label></div>
+    <div class="check-item"><input type="checkbox" id="q8"><label for="q8">Are you genuinely fascinated by aviation, rockets, drones, or space missions?</label></div>
+  </div>
+
+  <table class="fit-table" style="margin-top:16px">
+    <thead>
+      <tr><th>If you checked mostly...</th><th>Best match</th><th>Why</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Questions 1, 2, 3, 4</td>
+        <td style="color:var(--blue);font-weight:600">Data Science</td>
+        <td>You have a logical, analytical mind and enjoy tech. DS will challenge and reward you.</td>
+      </tr>
+      <tr>
+        <td>Questions 2, 5, 6</td>
+        <td style="color:var(--purple);font-weight:600">Management &amp; Data Science</td>
+        <td>You like business + people + strategy more than pure tech. This blends both worlds.</td>
+      </tr>
+      <tr>
+        <td>Questions 1, 3, 7</td>
+        <td style="color:var(--teal);font-weight:600">Electronic Systems</td>
+        <td>You have curiosity about physical hardware, circuits, and how electronic devices work.</td>
+      </tr>
+      <tr>
+        <td>Question 8 (strongly)</td>
+        <td style="color:var(--amber);font-weight:600">Aeronautical &amp; Space</td>
+        <td>Only choose this if aerospace is a genuine passion — not just "sounded cool."</td>
+      </tr>
+      <tr>
+        <td>None clearly (no strong pull)</td>
+        <td style="color:var(--purple);font-weight:600">Management &amp; Data Science first</td>
+        <td>Broadest subject exposure. You can discover interests while studying. Lowest risk if you remain undecided.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<hr class="sep">
+
+<!-- SECTION 6: PROS AND CONS -->
+<div class="section" id="proscons">
+  <div class="section-label">Section 06</div>
+  <h2>Honest Pros &amp; Cons of Each Program</h2>
+
+  <h3 style="color:var(--blue)">1. BS Data Science &amp; Applications</h3>
+  <div class="pc-grid">
+    <div class="pc-card pc-pros">
+      <h5>✓ Pros</h5>
+      <ul>
+        <li>Cheapest IIT Madras degree (₹3–3.5L total)</li>
+        <li>Open to all streams — no Physics needed</li>
+        <li>Most placement data available (real numbers, not promises)</li>
+        <li>Skills are used in every industry — maximum job flexibility</li>
+        <li>Proven academic quality — GATE 2025 AIR 1 from this program</li>
+        <li>Can run alongside another college degree</li>
+        <li>Leads to M.Tech/MS at IITM for top performers (CGPA 8+)</li>
+      </ul>
+    </div>
+    <div class="pc-card pc-cons">
+      <h5>✗ Cons</h5>
+      <ul>
+        <li>Math is genuinely hard — many students drop out at Foundation level</li>
+        <li>Entry-level DS market is getting crowded</li>
+        <li>Mostly MCQ exams — not great for building deep practical skills</li>
+        <li>No campus life — you're alone at home; needs extreme self-discipline</li>
+        <li>Average IIC-placed salary (₹6–7.5 LPA) is not dramatic for 4 years effort</li>
+        <li>IIT tag helps but does NOT guarantee premium placement like BTech</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="color:var(--purple); margin-top:28px">2. BS Management &amp; Data Science</h3>
+  <div class="pc-grid">
+    <div class="pc-card pc-pros">
+      <h5>✓ Pros</h5>
+      <ul>
+        <li><strong>Most accessible</strong> — no heavy physics, circuit, or pure coding required</li>
+        <li>Broad exposure: finance, marketing, HR, supply chain + data skills</li>
+        <li>Perfect for someone unsure of their direction</li>
+        <li>Business roles exist in literally every industry — maximum job diversity</li>
+        <li>Can layer an MBA on top later for massive salary boost</li>
+        <li>IIT Madras brand with IIMB/management school faculty — strong academic pedigree</li>
+      </ul>
+    </div>
+    <div class="pc-card pc-cons">
+      <h5>✗ Cons</h5>
+      <ul>
+        <li>Brand new program (2026) — zero placement data, zero alumni to consult</li>
+        <li>Industry may not yet know how to value this degree vs a regular MBA or BBA</li>
+        <li>Not a technical degree — coding is light; tech companies may prefer DS</li>
+        <li>For top management roles, recruiters still often prefer IIM MBA over this BS</li>
+        <li>You are essentially a test case for the first batch</li>
+        <li>Content taught by industry leaders vs pure IIT faculty — quality TBD</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="color:var(--teal); margin-top:28px">3. BS Electronic Systems</h3>
+  <div class="pc-grid">
+    <div class="pc-card pc-pros">
+      <h5>✓ Pros</h5>
+      <ul>
+        <li>Aligned with India's semiconductor boom — strong 5-year tailwind</li>
+        <li>Real campus lab sessions — actual IIT Madras infrastructure access</li>
+        <li>Hands-on, practical — you build and test real circuits</li>
+        <li>Fresher semiconductor salaries (₹6–12 LPA) are above IT services average</li>
+        <li>Less crowded job market for skilled candidates</li>
+        <li>Opens path to VLSI M.Tech (highest earning track in electronics)</li>
+      </ul>
+    </div>
+    <div class="pc-card pc-cons">
+      <h5>✗ Cons</h5>
+      <ul>
+        <li>Requires PCM — <strong>not suitable if you're Commerce/Arts background</strong></li>
+        <li>Costs more: ₹10–11L including mandatory travel to Chennai every semester</li>
+        <li>If you don't enjoy circuits and hardware, this is torture</li>
+        <li>Very narrow career path — hard to pivot to non-electronics roles</li>
+        <li>First placement batch only in 2027+ — no proven outcomes yet</li>
+        <li>Needs additional VLSI/embedded training beyond BS for best job prospects</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="color:var(--amber); margin-top:28px">4. BS Aeronautical &amp; Space Technology</h3>
+  <div class="pc-grid">
+    <div class="pc-card pc-pros">
+      <h5>✓ Pros</h5>
+      <ul>
+        <li>India's aviation and space sector is growing rapidly (ISRO, SpaceTech startups)</li>
+        <li>Prestigious IIT Madras Aerospace Engineering department backing it</li>
+        <li>Industry connections: HAL, Boeing, Airbus, GE Aerospace as potential employers</li>
+        <li>Unique — very few comparable programs without JEE</li>
+        <li>For a passionate aerospace student, this is a rare accessible gateway</li>
+        <li>Option to upgrade to on-campus degree level at IIT Madras for top performers</li>
+      </ul>
+    </div>
+    <div class="pc-card pc-cons">
+      <h5>✗ Cons</h5>
+      <ul>
+        <li><strong>Hardest program of the four</strong> — aerospace is brutally difficult even in regular BTech</li>
+        <li>Zero placement data — launched February 2026. You're guinea pig batch #1.</li>
+        <li>PSU aerospace jobs (ISRO, HAL) still require GATE + separate competitive exams</li>
+        <li>Very limited number of aerospace jobs compared to IT/management</li>
+        <li>Without genuine passion for aerospace, chance of dropout is very high</li>
+        <li>Narrow domain — hardest to pivot out of if things don't work out</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<hr class="sep">
+
+<!-- SECTION 7: REALITY CHECK -->
+<div class="section" id="reality">
+  <div class="section-label">Section 07</div>
+  <h2>Real-World Reality Check</h2>
+  <p class="section-desc">Things no brochure will tell you — but you absolutely need to know before enrolling.</p>
+
+  <h3>How Tough Is This Really?</h3>
+  <div class="callout callout-danger">
+    <strong>No program in this list is easy.</strong> IIT Madras designed these with the same rigor as their regular courses. The Foundation Level of Data Science alone covers statistics, probability, linear algebra, Python, and computational thinking — all at IIT level. Students who expected an easy online degree have been badly surprised. You will need 10–20 hours per week of focused studying. This is NOT a casual certificate course.
+  </div>
+
+  <div class="fact-grid">
+    <div class="fact-box"><div class="fnum" style="color:var(--blue)">~27%</div><div class="fdesc">Approximate active enrollment vs those who started DS (many drop at Foundation)</div></div>
+    <div class="fact-box"><div class="fnum" style="color:var(--blue)">10–20 hrs</div><div class="fdesc">Study hours per week needed per 2–3 courses in a term</div></div>
+    <div class="fact-box"><div class="fnum" style="color:var(--teal)">Every term</div><div class="fdesc">Electronics students must travel to Chennai for mandatory lab sessions</div></div>
+    <div class="fact-box"><div class="fnum" style="color:var(--amber)">Feb 2026</div><div class="fdesc">Aeronautical program launch date — almost no track record exists</div></div>
+  </div>
+
+  <h3>Online Degree Challenges (Specific to These Programs)</h3>
+  <ul style="padding-left:20px; color:var(--text2); font-size:14px; line-height:1.8">
+    <li><strong>Self-discipline is everything.</strong> No teacher chasing you, no classmates studying nearby, no daily schedule forcing you. If you can't study alone consistently, you will fail.</li>
+    <li><strong>Isolation is real.</strong> You miss the social energy, peer pressure (good kind), and daily campus interaction that drives regular college students forward.</li>
+    <li><strong>Doubt-clearing is slower.</strong> Unlike raising your hand in class, online support is via forums and weekly sessions. Self-learners do better here.</li>
+    <li><strong>Exam centres are real.</strong> Quizzes and end-terms are in-person at exam centres — so don't think you can cheat your way through.</li>
+    <li><strong>Employers are still learning about these degrees.</strong> Some recruiters immediately recognize IIT Madras — others ask "is this an online degree?" and treat it differently from a BTech.</li>
+  </ul>
+
+  <h3>Is the IIT Madras Name Enough?</h3>
+  <div class="callout callout-warn">
+    <strong>Honest answer: It helps, but it's not a magic key.</strong> The IIT Madras brand genuinely opens doors on your resume. Recruiters will notice it. But most companies that visit IIT Madras for placement hire BTech graduates, not online BS graduates. The BS placement system (IIC) is separate, smaller, and newer. The brand helps you get interviews — your skills close them.
+  </div>
+</div>
+
+<hr class="sep">
+
+<!-- SECTION 8: VERDICT -->
+<div class="section" id="verdict">
+  <div class="section-label">Section 08</div>
+  <h2>Final Verdict</h2>
+  <p class="section-desc">Specific answers for every question you have as a confused student.</p>
+
+  <div class="verdict-grid">
+    <div class="vc">
+      <div class="vc-label">Best overall for a confused beginner</div>
+      <div class="vc-winner win-blue">Data Science</div>
+      <div class="vc-reason">Most resources, most students, most proven outcomes, most flexible career paths. Best risk-adjusted option.</div>
+    </div>
+    <div class="vc">
+      <div class="vc-label">Safest option</div>
+      <div class="vc-winner win-purple">Management &amp; Data Science</div>
+      <div class="vc-reason">Least steep difficulty curve. Most forgiving if interest doesn't fully develop. Business skills transfer everywhere.</div>
+    </div>
+    <div class="vc">
+      <div class="vc-label">Highest earning potential</div>
+      <div class="vc-winner win-teal">Electronics (long term)</div>
+      <div class="vc-reason">VLSI semiconductor engineers at top companies earn ₹30–80 LPA with experience. Ceiling is higher — but only for those who specialize deeply.</div>
+    </div>
+    <div class="vc">
+      <div class="vc-label">Easiest to manage</div>
+      <div class="vc-winner win-purple">Management &amp; Data Science</div>
+      <div class="vc-reason">No heavy physics. No mandatory campus visits. More conceptual and readable. Less formula grinding.</div>
+    </div>
+    <div class="vc">
+      <div class="vc-label">Most future-proof</div>
+      <div class="vc-winner win-blue">Data Science</div>
+      <div class="vc-reason">AI/ML/data skills are embedded in every industry and growing. Tech skills compound over time. Versatile across roles, sectors, and geographies.</div>
+    </div>
+    <div class="vc">
+      <div class="vc-label">Most risky for a confused student</div>
+      <div class="vc-winner" style="color:var(--amber)">Aeronautical &amp; Space</div>
+      <div class="vc-reason">Hardest content, narrowest job market, zero placement history, and requires genuine passion to survive. Worst choice if undecided.</div>
+    </div>
+    <div class="vc">
+      <div class="vc-label">Best for higher studies later</div>
+      <div class="vc-winner win-blue">Data Science</div>
+      <div class="vc-reason">Proven GATE outcomes (AIR 1, 7, 10 in 2025). Pathway to M.Tech/MS at IITM itself. Multiple universities abroad accept graduates.</div>
+    </div>
+    <div class="vc">
+      <div class="vc-label">Best alongside another college</div>
+      <div class="vc-winner win-blue">Data Science</div>
+      <div class="vc-reason">Fully remote, flexible, no mandatory travel. Many students successfully run it alongside a BTech or BCA at their regular college.</div>
+    </div>
+  </div>
+</div>
+
+<hr class="sep">
+
+<!-- SECTION 9: RECOMMENDATION -->
+<div class="section" id="recommendation">
+  <div class="section-label">Section 09 · Most Important</div>
+  <h2>My Clear Recommendation</h2>
+
+  <div class="rec-box">
+    <div class="rec-headline">Primary Recommendation</div>
+    <h3>👉 Choose BS in Data Science &amp; Applications</h3>
+    <p class="rec-reason">
+      <strong>If you are confused, choose Data Science</strong> — because it is the only program that gives you ALL of the following at once: an affordable IIT Madras credential (₹3–3.5 lakhs), proven career outcomes with real placement data, skills that work in every industry (tech, finance, healthcare, e-commerce), the flexibility to study at your own pace without traveling anywhere, and a clear path to higher studies (M.Tech, MS abroad) if you do well. You don't need to be passionate about data right now. Many students who joined without interest discovered they enjoyed problem-solving through coding and math once they started. The Foundation level gives you enough time (3–6 months) to decide if you want to continue before you've invested too much.
+    </p>
+    <p style="margin-top:12px"><strong>What you must be honest about:</strong> You will need to study 10–15 hours per week seriously. The math in the Foundation level (statistics, probability, linear algebra) is real IIT-level content. If you're willing to put in that effort, this program has the best risk-to-reward ratio of the four options.</p>
+  </div>
+
+  <div class="backup-box">
+    <div class="backup-label">Backup / Alternative Option</div>
+    <h4>🥈 BS in Management &amp; Data Science (if you lean towards business over tech)</h4>
+    <p>
+      Choose this if you find that after exploring the Data Science qualifier prep content, you dislike heavy math and coding — but you enjoy business concepts, economics, and decision-making. Management &amp; DS gives you an IIT Madras credential with a more business-oriented focus. The catch is that it launched in 2026 and has no placement track record yet — so you're accepting some uncertainty. The upside: the skills you build (business analytics, finance basics, management principles) are useful for MBA prep, analyst roles, and corporate careers.
+    </p>
+  </div>
+
+  <div class="avoid-box">
+    <div class="avoid-label">⚠️ Course to Avoid for This Type of Student</div>
+    <h4>BS in Aeronautical &amp; Space Technology — Avoid Unless You're Truly Passionate</h4>
+    <p>
+      This is the <strong>worst choice</strong> for a student who is unsure of her interests. Here's why: It is the hardest of the four programs (aerodynamics, fluid mechanics, structural analysis — brutal even for motivated students). It has the narrowest job market — there are simply fewer aerospace jobs in India vs IT/management. It launched in February 2026, meaning you have no alumni to ask, no placement data to evaluate, and no peer reviews to read. And without genuine, burning interest in aviation or space, the difficulty will crush your motivation before you finish. If you want, try watching a few YouTube videos on aerodynamics or aerospace engineering — if they genuinely excite you, reconsider. But if your reason for choosing it is "it sounds impressive," please reconsider immediately.
+    </p>
+  </div>
+
+  <h3>Quick Decision Guide (Use This to Finalize)</h3>
+  <table class="fit-table">
+    <thead><tr><th>Your Situation</th><th>Choose This</th></tr></thead>
+    <tbody>
+      <tr><td>12th pass, confused, no clear interest, want safety</td><td style="color:var(--blue);font-weight:600">Data Science</td></tr>
+      <tr><td>12th pass, hate math, prefer reading/thinking/business</td><td style="color:var(--purple);font-weight:600">Management &amp; Data Science</td></tr>
+      <tr><td>PCM student who genuinely enjoyed Physics, loves gadgets</td><td style="color:var(--teal);font-weight:600">Electronic Systems</td></tr>
+      <tr><td>Genuinely obsessed with aviation, rockets, space since childhood</td><td style="color:var(--amber);font-weight:600">Aeronautical &amp; Space</td></tr>
+      <tr><td>Want to pursue MBA later and build a management career</td><td style="color:var(--purple);font-weight:600">Management &amp; Data Science</td></tr>
+      <tr><td>Want to do MS/higher studies abroad after this</td><td style="color:var(--blue);font-weight:600">Data Science</td></tr>
+      <tr><td>Want to do this alongside a regular BTech</td><td style="color:var(--blue);font-weight:600">Data Science</td></tr>
+      <tr><td>Budget is tight (under ₹4 lakhs total)</td><td style="color:var(--blue);font-weight:600">Data Science</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout callout-success" style="margin-top:24px">
+    <strong>Final thought for you:</strong> You don't need to be passionate to start. You need to be willing to try. The qualifier exam for Data Science is free to attempt with a small registration fee. Go through the 4-week qualifier prep content first — treat it like a free trial. If you enjoy the math and coding, enroll. If you hate it, you've lost almost nothing. That's the lowest-risk way to make this decision.
+  </div>
+</div>
+
+<div class="disclaimer">
+  <strong>Research note:</strong> This guide draws from IIT Madras official websites (study.iitm.ac.in/ds, study.iitm.ac.in/es, study.iitm.ac.in/ae, study.iitm.ac.in/mg), official press releases, Careers360 placement reports, student reviews on Shiksha/CollegeDunia/Quora, and semiconductor industry reports (Taggd, CareerVarta, 2025). Placement data reflects May 2024–January 2026. Aeronautical &amp; Space and Management &amp; Data Science program details sourced from IIT Madras launch announcements (February 2026). Salary ranges are realistic estimates — outcomes vary based on individual skills, effort, and market conditions. Last updated April 2026.
+</div>
+
+</div>
+</body>
+</html>
